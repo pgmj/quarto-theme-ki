@@ -6,8 +6,9 @@ format:
   revealjs:
     theme: [default, quarto-theme-ki/ki_embed.scss]
     embed-resources: true   # always: one standalone .html file
+    html-math-method: plain # no MathJax, so the deck works offline. Use katex or mathjax if a slide has math
     slide-number: true
-    footer: "Karolinska Institutet – ett medicinskt universitet"
+    footer: '[Magnus Johansson](https://ki.se/en/people/magnus-johansson-3){target="_blank"} - [ORCID 0000-0003-1669-592X](https://orcid.org/0000-0003-1669-592X){target="_blank"} - [Karolinska Institutet](https://ki.se){target="_blank"}'
     title-slide-attributes:
       data-background-color: "#4F0433"
   pptx:

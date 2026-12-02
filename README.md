@@ -38,6 +38,7 @@ format:
   revealjs:
     theme: [default, quarto-theme-ki/ki_embed.scss]
     embed-resources: true
+    html-math-method: plain
     slide-number: true
     footer: "Karolinska Institutet – ett medicinskt universitet"
     title-slide-attributes:
@@ -50,8 +51,17 @@ with fonts, images and the logo inside it, so it can be emailed, uploaded or ope
 without the project folder. Quarto sets `embed-resources` per document, so the
 theme cannot switch it on by itself; keep it in the front matter.
 
+### Offline rendering and viewing
+
+`ki_embed.scss` carries DM Sans inside it (the Google Fonts v17 latin-subset
+variable fonts, SIL Open Font License), so rendering needs no network and the
+.html shows the right font on a computer without internet. Characters outside
+the latin subset fall back to Helvetica Neue or Arial. `html-math-method: plain`
+stops reveal.js from loading MathJax from a CDN when the deck is opened. A deck
+with math needs `katex` or `mathjax` instead, and then the network.
+
 `ki.scss` is the same theme with the title-slide logo linked from `assets/`
-instead of embedded. It is kept as the readable source of the theme, not for
+and the fonts loaded from Google Fonts, instead of embedded. It is kept as the readable source of the theme, not for
 rendering decks. If you change `ki.scss`, make the same change in `ki_embed.scss`.
 
 ## Slide types
